@@ -25,5 +25,5 @@ Virtual Desktop|https://aws.amazon.com/workspaces|https://docs.microsoft.com/en-
 Application Runtime as a Service|https://aws.amazon.com/elasticbeanstalk/|https://azure.microsoft.com/services/app-service
 Application API Gateway|https://aws.amazon.com/api-gateway/|https://azure.microsoft.com/services/api-management/
 Content Delivery Network for Audio, Video, etc.|https://aws.amazon.com/cloudfront/|https://azure.microsoft.com/services/cdn/
-Cloud Provider Network Load Balancing|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
+Globally Load Balance through Cloud Provider Network|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
 
