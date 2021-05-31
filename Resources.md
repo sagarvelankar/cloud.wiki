@@ -26,9 +26,9 @@ Application|Application Runtime as a Service|https://aws.amazon.com/elasticbeans
 Application|Application API Gateway|https://aws.amazon.com/api-gateway/|https://azure.microsoft.com/services/api-management/
 Application|Content Delivery Network for Audio, Video, etc.|https://aws.amazon.com/cloudfront/|https://azure.microsoft.com/services/cdn/
 Network|Virtual Networking|https://aws.amazon.com/vpc/|https://azure.microsoft.com/services/virtual-network/
-Network|Subnet|https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html|https://docs.microsoft.com/en-us/azure/virtual-network/concepts-and-best-practices|
-Network|Virtual NIC|https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html|https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface
-Network|Cross Premises Connectivity|https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html|https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
+Network|Subnet|[Subnet](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html)|https://docs.microsoft.com/en-us/azure/virtual-network/concepts-and-best-practices|
+Network|Virtual NIC|[Elastic Network Interface](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)|https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface
+Network|Cross Premises Connectivity|[VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html)|https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
 Network|DNS|https://aws.amazon.com/route53/|https://azure.microsoft.com/services/dns/ https://azure.microsoft.com/services/traffic-manager/
 Network|Direct Connection|https://aws.amazon.com/directconnect/|https://azure.microsoft.com/services/expressroute/
 Network|L4 TCP/UDP/ICMP Load Balancer|[Network ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html)|https://azure.microsoft.com/services/load-balancer/
