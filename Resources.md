@@ -22,3 +22,8 @@ Virtual Machine,Container Single Mesh Networking|https://aws.amazon.com/app-mesh
 Serverless|https://aws.amazon.com/lambda/|https://azure.microsoft.com/services/functions/
 Serverless Orchestration|https://aws.amazon.com/step-functions/|https://azure.microsoft.com/services/logic-apps/
 Virtual Desktop|https://aws.amazon.com/workspaces|https://docs.microsoft.com/en-us/azure/virtual-desktop/
+Application Runtime as a Service|https://aws.amazon.com/elasticbeanstalk/|https://azure.microsoft.com/services/app-service
+Application API Gateway|https://aws.amazon.com/api-gateway/|https://azure.microsoft.com/services/api-management/
+Content Delivery Network for Audio, Video, etc.|https://aws.amazon.com/cloudfront/|https://azure.microsoft.com/services/cdn/
+Cloud Provider Network Load Balancing|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
+
