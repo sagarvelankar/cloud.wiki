@@ -21,3 +21,4 @@ Kubernetes Container Orchestration|https://aws.amazon.com/eks/|https://azure.mic
 Virtual Machine,Container Single Mesh Networking|https://aws.amazon.com/app-mesh/|https://docs.microsoft.com/en-us/azure/aks/servicemesh-osm-about
 Serverless|https://aws.amazon.com/lambda/|https://azure.microsoft.com/services/functions/
 Serverless Orchestration|https://aws.amazon.com/step-functions/|https://azure.microsoft.com/services/logic-apps/
+Virtual Desktop|https://aws.amazon.com/workspaces|https://docs.microsoft.com/en-us/azure/virtual-desktop/
