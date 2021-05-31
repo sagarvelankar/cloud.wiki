@@ -13,22 +13,22 @@ Virtual Machines|[EC2 Instance](https://aws.amazon.com/ec2/)|[EC2 Instance](http
 Batch Jobs|[Batch](https://aws.amazon.com/batch/)|[Batch](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/batch_job_definition)|[Batch](https://azure.microsoft.com/services/batch/)|[Batch](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/batch_pool)|[Job](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
 Virtual Machine Scaling|[Auto Scaling](https://aws.amazon.com/autoscaling/)|[Auto Scaling Group](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/autoscaling_group)|[Virtual Machine Scale Sets](https://docs.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-overview)|[Virtual Machine Scale Set](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/virtual_machine_scale_set)|[Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
-Description|AWS|Azure
--|-|-
-Container Orchestration|https://aws.amazon.com/ecs/ https://aws.amazon.com/fargate/|https://azure.microsoft.com/services/container-instances/
-Container Image Registry|https://aws.amazon.com/ecr/|https://azure.microsoft.com/services/container-registry/
-Kubernetes Container Orchestration|https://aws.amazon.com/eks/|https://azure.microsoft.com/services/kubernetes-service/
-Virtual Machine,Container Single Mesh Networking|https://aws.amazon.com/app-mesh/|https://docs.microsoft.com/en-us/azure/aks/servicemesh-osm-about
-Serverless|https://aws.amazon.com/lambda/|https://azure.microsoft.com/services/functions/
-Serverless Orchestration|https://aws.amazon.com/step-functions/|https://azure.microsoft.com/services/logic-apps/
-Virtual Desktop|https://aws.amazon.com/workspaces|https://docs.microsoft.com/en-us/azure/virtual-desktop/
-Application Runtime as a Service|https://aws.amazon.com/elasticbeanstalk/|https://azure.microsoft.com/services/app-service
-Application API Gateway|https://aws.amazon.com/api-gateway/|https://azure.microsoft.com/services/api-management/
-Content Delivery Network for Audio, Video, etc.|https://aws.amazon.com/cloudfront/|https://azure.microsoft.com/services/cdn/
-Globally Load Balance through Cloud Provider Network|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
-Virtual Networking|https://aws.amazon.com/vpc/|https://azure.microsoft.com/services/virtual-network/
-Cross Premises Connectivity|https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html|https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
-DNS|https://aws.amazon.com/route53/|https://azure.microsoft.com/services/dns/ https://azure.microsoft.com/services/traffic-manager/
-Direct Connection|https://aws.amazon.com/directconnect/|https://azure.microsoft.com/services/expressroute/
-L4 TCP/UDP/ICMP Load Balancer|https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html|https://azure.microsoft.com/services/load-balancer/
-L7 HTTP/HTTPS Load Balancer|https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html|https://azure.microsoft.com/services/application-gateway/
+Type|Description|AWS|Azure
+-|-|-|-
+Compute|Container Orchestration|https://aws.amazon.com/ecs/ https://aws.amazon.com/fargate/|https://azure.microsoft.com/services/container-instances/
+Compute|Container Image Registry|https://aws.amazon.com/ecr/|https://azure.microsoft.com/services/container-registry/
+Compute|Kubernetes Container Orchestration|https://aws.amazon.com/eks/|https://azure.microsoft.com/services/kubernetes-service/
+Compute|Virtual Machine,Container Single Mesh Networking|https://aws.amazon.com/app-mesh/|https://docs.microsoft.com/en-us/azure/aks/servicemesh-osm-about
+Compute|Serverless|https://aws.amazon.com/lambda/|https://azure.microsoft.com/services/functions/
+Compute|Serverless Orchestration|https://aws.amazon.com/step-functions/|https://azure.microsoft.com/services/logic-apps/
+Compute|Virtual Desktop|https://aws.amazon.com/workspaces|https://docs.microsoft.com/en-us/azure/virtual-desktop/
+Application|Application Runtime as a Service|https://aws.amazon.com/elasticbeanstalk/|https://azure.microsoft.com/services/app-service
+Application|Application API Gateway|https://aws.amazon.com/api-gateway/|https://azure.microsoft.com/services/api-management/
+Application|Content Delivery Network for Audio, Video, etc.|https://aws.amazon.com/cloudfront/|https://azure.microsoft.com/services/cdn/
+Network|Globally Load Balance through Cloud Provider Network|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
+Network|Virtual Networking|https://aws.amazon.com/vpc/|https://azure.microsoft.com/services/virtual-network/
+Network|Cross Premises Connectivity|https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html|https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
+Network|DNS|https://aws.amazon.com/route53/|https://azure.microsoft.com/services/dns/ https://azure.microsoft.com/services/traffic-manager/
+Network|Direct Connection|https://aws.amazon.com/directconnect/|https://azure.microsoft.com/services/expressroute/
+Network|L4 TCP/UDP/ICMP Load Balancer|https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html|https://azure.microsoft.com/services/load-balancer/
+Network|L7 HTTP/HTTPS Load Balancer|https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html|https://azure.microsoft.com/services/application-gateway/
