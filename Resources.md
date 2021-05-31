@@ -26,4 +26,9 @@ Application Runtime as a Service|https://aws.amazon.com/elasticbeanstalk/|https:
 Application API Gateway|https://aws.amazon.com/api-gateway/|https://azure.microsoft.com/services/api-management/
 Content Delivery Network for Audio, Video, etc.|https://aws.amazon.com/cloudfront/|https://azure.microsoft.com/services/cdn/
 Globally Load Balance through Cloud Provider Network|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
-
+Virtual Networking|https://aws.amazon.com/vpc/|https://azure.microsoft.com/services/virtual-network/
+Cross Premises Connectivity|https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html|https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
+DNS|https://aws.amazon.com/route53/|https://azure.microsoft.com/services/dns/ https://azure.microsoft.com/services/traffic-manager/
+Direct Connection|https://aws.amazon.com/directconnect/|https://azure.microsoft.com/services/expressroute/
+L4 TCP/UDP/ICMP Load Balancer|https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html|https://azure.microsoft.com/services/load-balancer/
+L7 HTTP/HTTPS Load Balancer|https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html|https://azure.microsoft.com/services/application-gateway/
