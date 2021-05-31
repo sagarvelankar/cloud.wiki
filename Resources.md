@@ -31,6 +31,6 @@ Network|Virtual NIC|https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-en
 Network|Cross Premises Connectivity|https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html|https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
 Network|DNS|https://aws.amazon.com/route53/|https://azure.microsoft.com/services/dns/ https://azure.microsoft.com/services/traffic-manager/
 Network|Direct Connection|https://aws.amazon.com/directconnect/|https://azure.microsoft.com/services/expressroute/
-Network|L4 TCP/UDP/ICMP Load Balancer|https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html|https://azure.microsoft.com/services/load-balancer/
-Network|L7 HTTP/HTTPS Load Balancer|https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html|https://azure.microsoft.com/services/application-gateway/
+Network|L4 TCP/UDP/ICMP Load Balancer|[Network ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html)|https://azure.microsoft.com/services/load-balancer/
+Network|L7 HTTP/HTTPS Load Balancer|[Application ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)|https://azure.microsoft.com/services/application-gateway/
 Network|Globally Load Balance through Cloud Provider Network|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
