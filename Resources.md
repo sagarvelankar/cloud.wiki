@@ -46,6 +46,6 @@ Storage|Offline Import/Export Storage from On Premise to Cloud|[snowball](https:
 Storage|Offline Petabyte and above Import/Export Storage from On Premise to Cloud|[snowball](https://aws.amazon.com/snowball)|[databox](https://azure.microsoft.com/services/storage/databox)
 Database|Relational|[RDS](https://aws.amazon.com/rds)|[sql-database](https://azure.microsoft.com/services/sql-database) [mysql](https://azure.microsoft.com/services/mysql) [postgresql](https://azure.microsoft.com/services/postgresql)
 Database|NoSQL/Document|[DynamoDB](https://aws.amazon.com/dynamodb/) [SimpleDB](https://aws.amazon.com/simpledb/) [DocumentDB](https://aws.amazon.com/documentdb/)|[CosmosDB](https://azure.microsoft.com/services/cosmos-db/)
-Database|Caching|[ElastiCache](https://aws.amazon.com/elasticache/) [ElasticSearch as a Service](https://aws.amazon.com/elasticsearch-service/)|[Cache for Redis](https://azure.microsoft.com/services/cache/)[ElasticSearch as a Service](https://azuremarketplace.microsoft.com/en-in/marketplace/apps/elastic.ec-azure?tab=Overview)
+Database|Caching|[ElastiCache](https://aws.amazon.com/elasticache/) [ElasticSearch as a Service](https://aws.amazon.com/elasticsearch-service/)|[Cache for Redis](https://azure.microsoft.com/services/cache/) [ElasticSearch as a Service](https://azuremarketplace.microsoft.com/en-in/marketplace/apps/elastic.ec-azure?tab=Overview)
 
 
