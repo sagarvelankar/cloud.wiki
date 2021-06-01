@@ -42,6 +42,6 @@ Storage|Archive|https://aws.amazon.com/s3/storage-classes|https://docs.microsoft
 Storage|Backup as a Service|https://aws.amazon.com/backup/|https://azure.microsoft.com/services/backup/
 Storage|Access Cloud Storage from On Premise|https://aws.amazon.com/storagegateway/|https://azure.microsoft.com/services/storsimple/
 Storage|Sync Data to and from different Cloud Storages and On Premise|https://aws.amazon.com/datasync/|https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-files-planning
-
-
+Storage|Offline Import/Export Storage from On Premise to Cloud|https://aws.amazon.com/snowball/|https://docs.microsoft.com/en-us/azure/storage/common/storage-import-export-service
+Storage|Offline Petabyte and above Import/Export Storage from On Premise to Cloud|https://aws.amazon.com/snowball/|https://azure.microsoft.com/services/storage/databox/
 
