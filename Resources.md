@@ -44,4 +44,6 @@ Storage|Access Cloud Storage from On Premise|https://aws.amazon.com/storagegatew
 Storage|Sync Data to and from different Cloud Storages and On Premise|https://aws.amazon.com/datasync/|https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-files-planning
 Storage|Offline Import/Export Storage from On Premise to Cloud|https://aws.amazon.com/snowball/|https://docs.microsoft.com/en-us/azure/storage/common/storage-import-export-service
 Storage|Offline Petabyte and above Import/Export Storage from On Premise to Cloud|https://aws.amazon.com/snowball/|https://azure.microsoft.com/services/storage/databox/
+Database|Relational|https://aws.amazon.com/rds/|https://azure.microsoft.com/services/sql-database/ https://azure.microsoft.com/services/mysql/ https://azure.microsoft.com/services/postgresql/
+
 
