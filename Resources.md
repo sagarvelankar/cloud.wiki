@@ -30,8 +30,18 @@ Network|Subnet|[Subnet](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Sub
 Network|Virtual NIC|[Elastic Network Interface](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)|https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface
 Network|Cross Premises Connectivity|[VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html)|https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
 Network|Virtual WAN|https://aws.amazon.com/transit-gateway|https://docs.microsoft.com/en-us/azure/virtual-wan
-Network|DNS|https://aws.amazon.com/route53/|https://azure.microsoft.com/services/dns/ https://azure.microsoft.com/services/traffic-manager/
 Network|Direct Connection|https://aws.amazon.com/directconnect/|https://azure.microsoft.com/services/expressroute/
 Network|L4 TCP/UDP/ICMP Load Balancer|[Network ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html)|https://azure.microsoft.com/services/load-balancer/
 Network|L7 HTTP/HTTPS Load Balancer|[Application ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)|https://azure.microsoft.com/services/application-gateway/
-Network|Globally Load Balance through Cloud Provider Network|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
+Network|Globally Load Balance using DNS|https://aws.amazon.com/route53/|https://azure.microsoft.com/services/dns/ https://azure.microsoft.com/services/traffic-manager/
+Network|Globally Load Balance using Cloud Provider Network|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
+Storage|Block|https://aws.amazon.com/ebs/|https://azure.microsoft.com/services/storage/disks/
+Storage|File|https://aws.amazon.com/efs/|https://azure.microsoft.com/services/storage/files/
+Storage|Object|https://aws.amazon.com/s3/|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
+Storage|Archive|https://aws.amazon.com/s3/storage-classes|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers
+Storage|Backup as a Service|https://aws.amazon.com/backup/|https://azure.microsoft.com/services/backup/
+Storage|Access Cloud Storage from On Premise|https://aws.amazon.com/storagegateway/|https://azure.microsoft.com/services/storsimple/
+Storage|Sync Data to and from different Cloud Storages and On Premise|https://aws.amazon.com/datasync/|https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-files-planning
+
+
+
