@@ -15,35 +15,35 @@ Virtual Machine Scaling|[Auto Scaling](https://aws.amazon.com/autoscaling/)|[Aut
 
 Type|Description|AWS|Azure
 -|-|-|-
-Compute|Container Orchestration|https://aws.amazon.com/ecs/ https://aws.amazon.com/fargate/|https://azure.microsoft.com/services/container-instances/
-Compute|Container Image Registry|https://aws.amazon.com/ecr/|https://azure.microsoft.com/services/container-registry/
-Compute|Kubernetes Container Orchestration|https://aws.amazon.com/eks/|https://azure.microsoft.com/services/kubernetes-service/
-Compute|Virtual Machine,Container Single Mesh Networking|https://aws.amazon.com/app-mesh/|https://docs.microsoft.com/en-us/azure/aks/servicemesh-osm-about
-Compute|Serverless|https://aws.amazon.com/lambda/|https://azure.microsoft.com/services/functions/
-Compute|Serverless Orchestration|https://aws.amazon.com/step-functions/|https://azure.microsoft.com/services/logic-apps/
-Compute|Virtual Desktop|https://aws.amazon.com/workspaces|https://docs.microsoft.com/en-us/azure/virtual-desktop/
-Application|Application Runtime as a Service|https://aws.amazon.com/elasticbeanstalk/|https://azure.microsoft.com/services/app-service
-Application|Application API Gateway|https://aws.amazon.com/api-gateway/|https://azure.microsoft.com/services/api-management/
-Application|Content Delivery Network for Audio, Video, etc.|https://aws.amazon.com/cloudfront/|https://azure.microsoft.com/services/cdn/
-Network|Virtual Networking|https://aws.amazon.com/vpc/|https://azure.microsoft.com/services/virtual-network/
+Compute|Container Orchestration|[ecs](https://aws.amazon.com/ecs) [fargate](https://aws.amazon.com/fargate)|[container-instances](https://azure.microsoft.com/services/container-instances)
+Compute|Container Image Registry|[ecr](https://aws.amazon.com/ecr)|[container-registry](https://azure.microsoft.com/services/container-registry)
+Compute|Kubernetes Container Orchestration|[eks](https://aws.amazon.com/eks)|[kubernetes-service](https://azure.microsoft.com/services/kubernetes-service)
+Compute|Virtual Machine,Container Single Mesh Networking|[app-mesh](https://aws.amazon.com/app-mesh)|https://docs.microsoft.com/en-us/azure/aks/servicemesh-osm-about
+Compute|Serverless|[lambda](https://aws.amazon.com/lambda)|[functions](https://azure.microsoft.com/services/functions)
+Compute|Serverless Orchestration|[step-functions](https://aws.amazon.com/step-functions)|[logic-apps](https://azure.microsoft.com/services/logic-apps)
+Compute|Virtual Desktop|[workspaces](https://aws.amazon.com/workspaces)|https://docs.microsoft.com/en-us/azure/virtual-desktop/
+Application|Application Runtime as a Service|[elasticbeanstalk](https://aws.amazon.com/elasticbeanstalk)|https://azure.microsoft.com/services/app-service
+Application|Application API Gateway|[api-gateway](https://aws.amazon.com/api-gateway)|[api-management](https://azure.microsoft.com/services/api-management)
+Application|Content Delivery Network for Audio, Video, etc.|[cloudfront](https://aws.amazon.com/cloudfront)|[cdn](https://azure.microsoft.com/services/cdn)
+Network|Virtual Networking|[vpc](https://aws.amazon.com/vpc)|[virtual-network](https://azure.microsoft.com/services/virtual-network)
 Network|Subnet|[Subnet](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Subnets.html)|https://docs.microsoft.com/en-us/azure/virtual-network/concepts-and-best-practices|
 Network|Virtual NIC|[Elastic Network Interface](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)|https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface
 Network|Cross Premises Connectivity|[VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html)|https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways
-Network|Virtual WAN|https://aws.amazon.com/transit-gateway|https://docs.microsoft.com/en-us/azure/virtual-wan
-Network|Direct Connection|https://aws.amazon.com/directconnect/|https://azure.microsoft.com/services/expressroute/
-Network|L4 TCP/UDP/ICMP Load Balancer|[Network ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html)|https://azure.microsoft.com/services/load-balancer/
-Network|L7 HTTP/HTTPS Load Balancer|[Application ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)|https://azure.microsoft.com/services/application-gateway/
-Network|Globally Load Balance using DNS|https://aws.amazon.com/route53/|https://azure.microsoft.com/services/dns/ https://azure.microsoft.com/services/traffic-manager/
-Network|Globally Load Balance using Cloud Provider Network|https://aws.amazon.com/global-accelerator/|https://azure.microsoft.com/services/frontdoor/ https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
-Storage|Block|https://aws.amazon.com/ebs/|https://azure.microsoft.com/services/storage/disks/
-Storage|File|https://aws.amazon.com/efs/|https://azure.microsoft.com/services/storage/files/
-Storage|Object|https://aws.amazon.com/s3/|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
-Storage|Archive|https://aws.amazon.com/s3/storage-classes|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers
-Storage|Backup as a Service|https://aws.amazon.com/backup/|https://azure.microsoft.com/services/backup/
-Storage|Access Cloud Storage from On Premise|https://aws.amazon.com/storagegateway/|https://azure.microsoft.com/services/storsimple/
-Storage|Sync Data to and from different Cloud Storages and On Premise|https://aws.amazon.com/datasync/|https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-files-planning
-Storage|Offline Import/Export Storage from On Premise to Cloud|https://aws.amazon.com/snowball/|https://docs.microsoft.com/en-us/azure/storage/common/storage-import-export-service
-Storage|Offline Petabyte and above Import/Export Storage from On Premise to Cloud|https://aws.amazon.com/snowball/|https://azure.microsoft.com/services/storage/databox/
-Database|Relational|https://aws.amazon.com/rds/|https://azure.microsoft.com/services/sql-database/ https://azure.microsoft.com/services/mysql/ https://azure.microsoft.com/services/postgresql/
+Network|Virtual WAN|[transit-gateway](https://aws.amazon.com/transit-gateway)|https://docs.microsoft.com/en-us/azure/virtual-wan
+Network|Direct Connection|[directconnect](https://aws.amazon.com/directconnect)|[expressroute](https://azure.microsoft.com/services/expressroute)
+Network|L4 TCP/UDP/ICMP Load Balancer|[Network ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html)|[load-balancer](https://azure.microsoft.com/services/load-balancer)
+Network|L7 HTTP/HTTPS Load Balancer|[Application ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)|[application-gateway](https://azure.microsoft.com/services/application-gateway)
+Network|Globally Load Balance using DNS|[route53](https://aws.amazon.com/route53)|[dns](https://azure.microsoft.com/services/dns) [traffic-manager](https://azure.microsoft.com/services/traffic-manager)
+Network|Globally Load Balance using Cloud Provider Network|[global-accelerator](https://aws.amazon.com/global-accelerator)|[frontdoor](https://azure.microsoft.com/services/frontdoor) https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
+Storage|Block|[ebs](https://aws.amazon.com/ebs)|[disks]([storage](https://azure.microsoft.com/services/storage)disks)
+Storage|File|[efs](https://aws.amazon.com/efs)|[files]([storage](https://azure.microsoft.com/services/storage)files)
+Storage|Object|[s3](https://aws.amazon.com/s3)|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
+Storage|Archive|[s3](https://aws.amazon.com/s3)storage-classes|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers
+Storage|Backup as a Service|[backup](https://aws.amazon.com/backup)|[backup](https://azure.microsoft.com/services/backup)
+Storage|Access Cloud Storage from On Premise|[storagegateway](https://aws.amazon.com/storagegateway)|[storsimple](https://azure.microsoft.com/services/storsimple)
+Storage|Sync Data to and from different Cloud Storages and On Premise|[datasync](https://aws.amazon.com/datasync)|https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-files-planning
+Storage|Offline Import/Export Storage from On Premise to Cloud|[snowball](https://aws.amazon.com/snowball)|https://docs.microsoft.com/en-us/azure/storage/common/storage-import-export-service
+Storage|Offline Petabyte and above Import/Export Storage from On Premise to Cloud|[snowball](https://aws.amazon.com/snowball)|[databox]([storage](https://azure.microsoft.com/services/storage)databox)
+Database|Relational|[rds](https://aws.amazon.com/rds)|[sql-database](https://azure.microsoft.com/services/sql-database) [mysql](https://azure.microsoft.com/services/mysql) [postgresql](https://azure.microsoft.com/services/postgresql)
 
 
