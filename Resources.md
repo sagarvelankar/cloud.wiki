@@ -35,15 +35,14 @@ Network|L4 TCP/UDP/ICMP Load Balancer|[Network ELB](https://docs.aws.amazon.com/
 Network|L7 HTTP/HTTPS Load Balancer|[Application ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)|[application-gateway](https://azure.microsoft.com/services/application-gateway)
 Network|Globally Load Balance using DNS|[route53](https://aws.amazon.com/route53)|[dns](https://azure.microsoft.com/services/dns) [traffic-manager](https://azure.microsoft.com/services/traffic-manager)
 Network|Globally Load Balance using Cloud Provider Network|[global-accelerator](https://aws.amazon.com/global-accelerator)|[frontdoor](https://azure.microsoft.com/services/frontdoor) https://docs.microsoft.com/en-us/azure/load-balancer/cross-region-overview
-Storage|Block|[ebs](https://aws.amazon.com/ebs)|[disks]([storage](https://azure.microsoft.com/services/storage)disks)
-Storage|File|[efs](https://aws.amazon.com/efs)|[files]([storage](https://azure.microsoft.com/services/storage)files)
+Storage|Block|[ebs](https://aws.amazon.com/ebs)|[disks](https://azure.microsoft.com/services/storage/disks)
+Storage|File|[efs](https://aws.amazon.com/efs)|[files](https://azure.microsoft.com/services/storage/files)
 Storage|Object|[s3](https://aws.amazon.com/s3)|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
 Storage|Archive|[s3](https://aws.amazon.com/s3)storage-classes|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers
 Storage|Backup as a Service|[backup](https://aws.amazon.com/backup)|[backup](https://azure.microsoft.com/services/backup)
 Storage|Access Cloud Storage from On Premise|[storagegateway](https://aws.amazon.com/storagegateway)|[storsimple](https://azure.microsoft.com/services/storsimple)
 Storage|Sync Data to and from different Cloud Storages and On Premise|[datasync](https://aws.amazon.com/datasync)|https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-files-planning
 Storage|Offline Import/Export Storage from On Premise to Cloud|[snowball](https://aws.amazon.com/snowball)|https://docs.microsoft.com/en-us/azure/storage/common/storage-import-export-service
-Storage|Offline Petabyte and above Import/Export Storage from On Premise to Cloud|[snowball](https://aws.amazon.com/snowball)|[databox]([storage](https://azure.microsoft.com/services/storage)databox)
+Storage|Offline Petabyte and above Import/Export Storage from On Premise to Cloud|[snowball](https://aws.amazon.com/snowball)|[databox](https://azure.microsoft.com/services/storage/databox)
 Database|Relational|[rds](https://aws.amazon.com/rds)|[sql-database](https://azure.microsoft.com/services/sql-database) [mysql](https://azure.microsoft.com/services/mysql) [postgresql](https://azure.microsoft.com/services/postgresql)
-
 
