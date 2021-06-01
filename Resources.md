@@ -38,7 +38,7 @@ Network|Globally Load Balance using Cloud Provider Network|[global-accelerator](
 Storage|Block|[ebs](https://aws.amazon.com/ebs)|[disks](https://azure.microsoft.com/services/storage/disks)
 Storage|File|[efs](https://aws.amazon.com/efs)|[files](https://azure.microsoft.com/services/storage/files)
 Storage|Object|[s3](https://aws.amazon.com/s3)|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
-Storage|Archive|[s3](https://aws.amazon.com/s3)storage-classes|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers
+Storage|Archive|[s3 Storage Classes](https://aws.amazon.com/s3/storage-classes)|https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-storage-tiers
 Storage|Backup as a Service|[backup](https://aws.amazon.com/backup)|[backup](https://azure.microsoft.com/services/backup)
 Storage|Access Cloud Storage from On Premise|[storagegateway](https://aws.amazon.com/storagegateway)|[storsimple](https://azure.microsoft.com/services/storsimple)
 Storage|Sync Data to and from different Cloud Storages and On Premise|[datasync](https://aws.amazon.com/datasync)|https://docs.microsoft.com/en-us/azure/storage/files/storage-sync-files-planning
